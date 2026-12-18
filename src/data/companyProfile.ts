@@ -2,7 +2,8 @@ export const companyProfile = {
   established: 'Established in 2013',
   homepage: {
     title: 'Reliable Freight. Professional Drivers. Australia-Wide.',
-    intro: 'From urgent Sydney deliveries to scheduled interstate freight, 1st Class Express keeps your business moving with the right vehicle, experienced drivers and clear communication.',
+    intro: 'Focused on your urgent Sydney BULK deliveries to Scheduled Local, Regional NSW, and FULL load Interstate Services. 1st Class Express keeps your business moving with the right vehicles, experienced drivers and clear communication.',
+    specialisation: 'We are the A-Z specialists for full load in Bulk Heavy Rigid vehicle, Semi and B Double trailer freight movers giving you an experience to reach high DIFOT levels every-time.',
     detail: 'Tell us what is moving, where it needs to go and when it needs to arrive. We will assess the freight and respond with the right transport plan.',
     supportingLine: 'Fast quote response • Flexible fleet • Professional delivery',
   },

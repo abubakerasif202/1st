@@ -57,6 +57,7 @@ export default function HomePage() {
         <p className="lovable-kicker">Australian Owned Transport</p>
         <h1 id="home-hero-title">Reliable Freight.<br/><span>Professional Drivers.</span><br/>Australia-Wide.</h1>
         <p className="hybrid-hero__lead">{companyProfile.homepage.intro}</p>
+        <p className="hybrid-hero__lead">{companyProfile.homepage.specialisation}</p>
         <div className="lovable-actions hybrid-hero__actions">
           <a className="lovable-btn lovable-btn--primary" href="#quick-quote">Get a Free Quote <ArrowRight size={18} aria-hidden="true"/></a>
           <Link className="lovable-btn lovable-btn--secondary" to="/fleet">Explore Our Fleet</Link>

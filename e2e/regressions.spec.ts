@@ -279,3 +279,26 @@ async function advanceToReviewStep(page: import('@playwright/test').Page) {
 
   await expect(page.locator('.fq-terms .fq-check')).toBeVisible()
 }
+
+test('freight hero keeps the intended three lines and clear actions', async ({ page }) => {
+  await page.goto('/')
+  for (const width of [320, 375, 768, 1024, 1440, 1920]) {
+    await page.setViewportSize({ width, height: 900 })
+    await page.evaluate(() => document.fonts.ready)
+    const lines = await page.locator('#home-hero-title').evaluate(heading =>
+      Math.round(heading.offsetHeight / parseFloat(getComputedStyle(heading).lineHeight)))
+    expect(lines, String(width)).toBe(3)
+    const actions = await page.locator('.hybrid-hero__actions').boundingBox()
+    const rail = await page.locator('.hybrid-hero__rail').boundingBox()
+    expect(actions!.y + actions!.height).toBeLessThanOrEqual(rail!.y)
+  }
+})
+
+test('handbook headings fit at narrow phone width', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 800 })
+  await page.goto('/driver-handbook')
+  await expect(page.locator('#acknowledgement')).toBeVisible()
+  await page.evaluate(() => document.fonts.ready)
+  expect(await page.locator('.hb-section h2').evaluateAll(headings =>
+    headings.filter(h => h.scrollWidth > h.clientWidth).map(h => h.id))).toEqual([])
+})
