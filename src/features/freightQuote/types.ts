@@ -1,5 +1,5 @@
 // Domain types for the freight quote system. These mirror the database schema
-// in supabase/migrations/0001_freight_quote_system.sql. The wizard, the API
+// in supabase/migrations/20260904034226_freight_quote_system.sql. The wizard, the API
 // route and the confirmation page all speak these shapes.
 
 export const AU_STATES = ['NSW', 'VIC', 'QLD', 'SA', 'WA', 'TAS', 'ACT', 'NT'] as const
