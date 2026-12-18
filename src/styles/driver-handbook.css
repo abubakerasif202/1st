@@ -417,6 +417,7 @@
   .hb-doc { width: calc(100% - 20px); padding: 20px; font-size: 13px; }
   .hb-cover { grid-template-columns: 1fr; padding: 22px; }
   .hb-cover h1 { font-size: 32px; }
+  .hb-section h2 { font-size: clamp(21px, 6.5vw, 25px); overflow-wrap: anywhere; }
   .hb-cover img { width: 84px; }
   .hb-contents,
   .hb-standards,
